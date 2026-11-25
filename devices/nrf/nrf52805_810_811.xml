@@ -35,7 +35,7 @@
       <vector device-series="810|811" position="28" name="PWM0"/>
       <vector device-series="810|811" position="29" name="PDM"/>
       <memory name="flash" access="rx" start="0x00000000" size="196608"/>
-      <memory name="code" access="rwx" start="0x800000" size="24576"/>
+      <memory name="code" access="rwx" start="0x800000" size="24576" alias="ram"/>
       <memory name="ram" access="rwx" start="0x20000000" size="24576"/>
     </driver>
     <driver name="aar" type="nrf52"/>

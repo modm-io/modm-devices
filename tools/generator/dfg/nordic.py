@@ -158,7 +158,7 @@ def _device_tree(p) -> DeviceTree:
     )
     for section in p["memories"]:
         core_child.addChild("memory").setAttributes(
-            ["name", "access", "start", "size"], section
+            ["name", "access", "start", "size", "alias"], section
         )
     # sort the node children by start address and size
     core_child.addSortKey(
