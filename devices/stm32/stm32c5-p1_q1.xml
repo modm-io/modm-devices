@@ -494,6 +494,33 @@
         <request position="94">
           <signal driver="xspi" instance="1"/>
         </request>
+        <request position="95">
+          <signal driver="tim" instance="20" name="cc1"/>
+        </request>
+        <request position="96">
+          <signal driver="tim" instance="20" name="cc2"/>
+        </request>
+        <request position="97">
+          <signal driver="tim" instance="20" name="cc3"/>
+        </request>
+        <request position="98">
+          <signal driver="tim" instance="20" name="cc4"/>
+        </request>
+        <request position="99">
+          <signal driver="tim" instance="20" name="upd"/>
+        </request>
+        <request position="100">
+          <signal driver="tim" instance="20" name="trgi"/>
+        </request>
+        <request position="101">
+          <signal driver="tim" instance="20" name="com"/>
+        </request>
+        <request position="102">
+          <signal driver="dac" instance="2" name="ch1"/>
+        </request>
+        <request position="103">
+          <signal driver="dac" instance="2" name="ch2"/>
+        </request>
       </requests>
     </driver>
     <driver name="lpuart" type="stm32-c7amba_sci3-v3.4">
